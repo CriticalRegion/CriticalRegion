@@ -13,7 +13,6 @@ I build fast, ship demos that work live, and care about the boring parts that ma
 
 <p>
   <img src="https://img.shields.io/badge/Build%20Circuit%2026-WINNER-f59e0b?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oxford%20FinHack-26-0ea5e9?style=for-the-badge" />
 </p>
 
 </div>
@@ -33,14 +32,14 @@ I build fast, ship demos that work live, and care about the boring parts that ma
          '-------'
 ```
 
-## Recent wins
+## Recent hackathon builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### Aftershock · Build Circuit 26
-**Deen Developers Build Circuit, winner.**
+**Winner, Voice & Video Agents track, Deen Developers Build Circuit.**
 After a quake, voice agents account for every resident and get every displaced family to a safe bed, in their own language and in their warden's voice.
 
 ```
@@ -60,7 +59,7 @@ After a quake, voice agents account for every resident and get every displaced f
 <td width="50%" valign="top">
 
 ### Frontline · Oxford FinHack 26
-**An AI caseworker for money emergencies, built for councils.**
+**Built at Oxford FinHack 26 (team of four).** An AI caseworker for money emergencies, built for councils.
 Opens a conversation in the resident's language, checks the council's own rules, and hands the case to a human who decides.
 
 ```
