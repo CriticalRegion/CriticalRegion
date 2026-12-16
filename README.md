@@ -44,12 +44,7 @@
 
 ### 📡 Order book (now)
 
-```text
- BID  building   regime classifier on QTE data · Aftershock public release
- BID  learning   agent evals; making LLM tool use boringly reliable
- ASK  ask me     voice agents · allocation engines · what a judged demo needs
- ───  side PnL   Zetamac 80 · Lichess bullet 1900 · badminton
-```
+<img src="orderbook.svg" width="100%" alt="Order book: ask me about voice agents, allocation engines and judged demos; building a QTE regime classifier and the Aftershock public release; learning agent evals and reliable LLM tool use; side PnL: Zetamac 80, Lichess bullet 1900, badminton"/>
 
 ### ✍️ Latest from Sand Chef
 
