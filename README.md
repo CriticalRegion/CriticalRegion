@@ -13,14 +13,7 @@
 
 </div>
 
-```text
-┌─ CRIT/GBP ─────────────────────────────────────────────────── LIVE ─┐
-│  desk      Quant Trader/Researcher · Queen's Tower Exchange (QTE)    │
-│  book      stat-arb pairs · regime detection (HMM + CUSUM)           │
-│  venue     BSc Economics, Finance & Data Science · Imperial ('29)    │
-│  side      voice agents · allocation algorithms · LLM tool use       │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<img src="ticker.svg" width="100%" alt="Desk profile: Quant Trader/Researcher at Queen's Tower Exchange; stat-arb pairs and regime detection; BSc Economics, Finance and Data Science at Imperial; voice agents, allocation algorithms, LLM tool use"/>
 
 ### 🕯️ Contribution tape
 
@@ -70,3 +63,4 @@
 <sub>pinned repos are the receipts · if it's in here, it runs</sub>
 
 </div>
+
