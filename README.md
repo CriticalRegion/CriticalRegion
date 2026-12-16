@@ -1,133 +1,72 @@
+<!-- Profile README for github.com/CriticalRegion — lives in the CriticalRegion/CriticalRegion repo -->
+
 <div align="center">
 
-```
-  ____  ____  _ _   _  ____    _    _       ____  _____ ____ ___ ___  _   _
- / ___||  _ \| (_) | |/ ___|  / \  | |     |  _ \| ____/ ___|_ _/ _ \| \ | |
-| |    | |_) | | |_| | |     / _ \ | |     | |_) |  _|| |  _ | | | | |  \| |
-| |___ |  _ <| |  _  | |___ / ___ \| |___  |  _ <| |__| |_| || | |_| | |\  |
- \____||_| \_\_|_| |_|\____/_/   \_\_____| |_| \_\_____\____|___\___/|_| \_|
-```
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0ECB81&center=true&vCenter=true&width=720&lines=%24CRIT+%E2%96%B2+Sanjiv+Karthikeyan+%C2%B7+EFDS+%40+Imperial;quant+research+%C2%B7+voice+agents+%C2%B7+hackathons;if+it's+pinned%2C+it+runs." alt="Sanjiv Karthikeyan: quant research, voice agents, hackathons" />
 
-**Quant by training. Hackathon builder by obsession.**
-I build fast, ship demos that work live, and care about the boring parts that make them real.
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Build%20Circuit%2026-WINNER-f59e0b?style=for-the-badge&logoColor=white" />
-</p>
+<a href="https://sanjiv.uk"><img src="https://img.shields.io/badge/sanjiv.uk-0b0e11?style=flat-square&logo=googlechrome&logoColor=0ECB81" alt="Website"/></a>
+<a href="https://uk.linkedin.com/in/sanjiv-karthikeyan-0347b82b0"><img src="https://img.shields.io/badge/LinkedIn-0b0e11?style=flat-square&logo=linkedin&logoColor=0ECB81" alt="LinkedIn"/></a>
+<a href="https://blog.sanjiv.uk"><img src="https://img.shields.io/badge/Sand_Chef_(blog)-0b0e11?style=flat-square&logo=blogger&logoColor=0ECB81" alt="Blog"/></a>
+<a href="mailto:sanjiv.karthikeyan@gmail.com"><img src="https://img.shields.io/badge/Email-0b0e11?style=flat-square&logo=gmail&logoColor=0ECB81" alt="Email"/></a>
 
 </div>
 
----
-
-```
-        ___________
-       '._==_==_=_.'
-       .-\:      /-.
-      | (|:.     |) |
-       '-|:.     |-'
-         \::.    /
-          '::. .'
-            ) (
-          _.' '._
-         '-------'
+```text
+┌─ CRIT/GBP ─────────────────────────────────────────────────── LIVE ─┐
+│  desk      Quant Trader/Researcher · Queen's Tower Exchange (QTE)    │
+│  book      stat-arb pairs · regime detection (HMM + CUSUM)           │
+│  venue     BSc Economics, Finance & Data Science · Imperial ('29)    │
+│  side      voice agents · allocation algorithms · LLM tool use       │
+└──────────────────────────────────────────────────────────────────────┘
 ```
 
-## Recent hackathon builds
+### 🕯️ Contribution tape
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<!-- Generated daily by github-candles (one weekly candle = one week of commits). See SETUP.md. -->
+<img src="chart-year.svg" width="100%" alt="52-week contribution candlestick chart"/>
 
-### Aftershock · Build Circuit 26
-**Winner, Voice & Video Agents track, Deen Developers Build Circuit.**
-After a quake, voice agents account for every resident and get every displaced family to a safe bed, in their own language and in their warden's voice.
+### 📒 Fills: hackathon blotter
 
+| Date | Venue | Build | Fill |
+|:--|:--|:--|:--|
+| Dec 26 | **NS27 Arctic Express** · 194 picked from 1,500+ | **Clawback**: proves when telcos charge loyal customers more than new ones | Owned the evidence pipeline |
+| Nov 26 | **Build Circuit** · application-only | **[Aftershock](https://github.com/CriticalRegion/aftershock)**: post-quake voice roll call + family rehousing | 🟢 **Track winner** · £1,000 |
+| Nov 26 | **Imperial AI Hack** · 500, invite-only | **VoiceVector**: voice-driven ATC trainer, 0.41 s median turn | 🟢 **Bounty winner** |
+| Nov 26 | **Oxford FinHack** | **Frontline**: AI caseworker for money emergencies | Owned the server side |
+| Nov 26 | **Retail AI & Agents** · Nebius × NVIDIA | **Iris**: forecasts stock-outs, drafts supplier orders | Owned forecasting + sourcing |
+| Nov 26 | **Replit × Corgi** | **Delay Repay Bot**: rail delay claims in one tap | Shipped the front end |
+
+### 🔓 Open source
+
+- **ggml-org/llama.cpp**: `common : decode the seq_rm probe one token per batch` (PR)
+- **[aftershock](https://github.com/CriticalRegion/aftershock)**: one-command provisioning, offline demo mode
+
+### 🧰 Stack
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,ts,react,nextjs,fastapi,supabase,postgres,aws,vercel,git,linux&theme=dark" alt="Stack"/>
+
+`statsmodels` · `hmmlearn` · `scikit-learn` · `pandas` · `MNE` · `llama.cpp` · `ElevenLabs` · `QLoRA / GGUF`
+
+### 📡 Order book (now)
+
+```text
+ BID  building   regime classifier on QTE data · Aftershock public release
+ BID  learning   agent evals; making LLM tool use boringly reliable
+ ASK  ask me     voice agents · allocation engines · what a judged demo needs
+ ───  side PnL   Zetamac 80 · Lichess bullet 1900 · badminton
 ```
- [ VOICE ]----[ ALLOCATE ]----[ BRIEF ]
-   ElevenLabs   atomic holds    lip-synced
-   25 languages  re-planning     video
-```
 
-- ElevenLabs voice agent, 25 languages, structured data via tool calls
-- Allocation engine: hard constraints, atomic room holds, live re-planning
-- Async lip-synced briefing videos (ElevenLabs + VEED)
-- Supabase Postgres, realtime, Edge Functions · React + Vite
+### ✍️ Latest from Sand Chef
 
-`TypeScript` `React` `Supabase` `ElevenLabs` `VEED`
-
-</td>
-<td width="50%" valign="top">
-
-### Frontline · Oxford FinHack 26
-**Built at Oxford FinHack 26 (team of four).** An AI caseworker for money emergencies, built for councils.
-Opens a conversation in the resident's language, checks the council's own rules, and hands the case to a human who decides.
-
-```
- [ RESIDENT ]--->[ RULES ]--->[ CASEWORKER ]
-   in-language    pure fns     decides
-   chat           tested       (always)
-```
-
-- Rule-based skills as pure functions, fully tested
-- Human-in-the-loop: consent gates, named reviewers, server-side refusals
-- Cash-flow forecasting against a synthetic ledger
-
-`TypeScript` `Next.js` `Gemini` `OpenAI` `Neon Postgres`
-
-</td>
-</tr>
-</table>
-
----
-
-## Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs,python,supabase,postgres,nodejs,git,github,vercel,tailwind,vite&theme=dark" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Quant-Finance-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Voice%20AI-ElevenLabs-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLM%20Agents-Tool%20calling-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hackathons-Always-f97316?style=flat-square" />
-</p>
-
----
-
-## Stats
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 <div align="center">
-<img height="170" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=CriticalRegion&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CriticalRegion&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+<img src="https://streak-stats.demolab.com?user=CriticalRegion&theme=tokyonight&hide_border=true&background=0B0E11&ring=0ECB81&fire=F6465D&currStreakLabel=0ECB81" alt="Contribution streak"/>
+
+<sub>pinned repos are the receipts · if it's in here, it runs</sub>
+
 </div>
-
-<div align="center">
-<img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=CriticalRegion&theme=tokyonight&hide_border=true&background=0D1117" />
-</div>
-
----
-
-## Currently
-
-```
- > building   Frontline and Aftershock, plus a regime classifier for QTE data
- > learning   agent evals, and making LLM tool use boringly reliable
- > chasing    the next hackathon, and the one after that
- > ask me     voice agents, allocation algorithms, what a judged demo needs
-```
-
----
-
-## Connect
-
-<p>
-  <a href="https://github.com/CriticalRegion"><img src="https://img.shields.io/badge/GitHub-CriticalRegion-181717?style=for-the-badge&logo=github" /></a>
-</p>
-
-```
-  ==========================================
-   pinned repos are the receipts. if it's
-   in here, it runs.
-  ==========================================
-```
